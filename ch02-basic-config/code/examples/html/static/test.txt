@@ -1,0 +1,3 @@
+这个文件是静态文件示例。
+访问此文件时，Nginx 不会启用 Gzip 压缩（因为 location /static/ 设置了 gzip off）。
+并且响应头中应包含 X-Location: Static Files。

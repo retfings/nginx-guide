@@ -1,0 +1,62 @@
+<!--
+第 1 章：Nginx 概述与安装
+示例：自定义欢迎页面
+前置知识：第 1 章
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nginx 教程 - 第 1 章</title>
+    <style>
+        body {
+            font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+            background: #f5f5f5;
+            color: #333;
+        }
+        h1 { color: #009639; }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+        .info {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .info dt {
+            font-weight: bold;
+            margin-top: 10px;
+            color: #009639;
+        }
+        .info dd {
+            margin-left: 0;
+            padding: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Nginx 完全指南</h1>
+    <div class="card">
+        <h2>第 1 章：Nginx 概述与安装</h2>
+        <p>欢迎！Nginx 已成功运行。</p>
+        <dl class="info">
+            <dt>服务器信息</dt>
+            <dd id="server-info">正在获取...</dd>
+            <dt>访问时间</dt>
+            <dd id="access-time"></dd>
+        </dl>
+    </div>
+    <script>
+        document.getElementById("server-info").textContent = "Nginx " + location.host;
+        document.getElementById("access-time").textContent = new Date().toLocaleString("zh-CN");
+    </script>
+</body>
+</html>

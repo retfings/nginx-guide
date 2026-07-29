@@ -1,0 +1,5 @@
+{
+    "chapter": 2,
+    "title": "API Server Demo",
+    "message": "这是 API server (localhost:8081) 的根页面。访问 /debug 查看请求信息。"
+}

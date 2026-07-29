@@ -1,0 +1,43 @@
+<!--
+第 2 章：基本配置与核心概念
+示例：基础首页
+前置知识：第 2 章
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第 2 章演示 - 主站点</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; }
+        h1 { color: #009639; }
+        .card { background: #f5f5f5; border-radius: 8px; padding: 20px; margin-top: 20px; }
+        code { background: #e0e0e0; padding: 2px 6px; border-radius: 3px; }
+        ul { list-style: none; padding: 0; }
+        li { padding: 10px 0; border-bottom: 1px solid #ddd; }
+        li:last-child { border-bottom: none; }
+        a { color: #009639; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>第 2 章演示：主站点</h1>
+    <p>这是 main server (localhost:8080) 的根页面。</p>
+    <div class="card">
+        <h2>测试链接</h2>
+        <ul>
+            <li><a href="/">首页</a> - 当前页面</li>
+            <li><a href="/status">状态信息</a> - 使用变量返回服务器信息</li>
+            <li><a href="/api/test">API 端点</a> - 演示 location 继承与覆盖</li>
+            <li><a href="/static/test.txt">静态文件</a> - 演示 gzip off 的 location</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h2>期待的行为</h2>
+        <p>访问 <code>/status</code> 时应看到纯文本的服务器信息。</p>
+        <p>访问 <code>/api/test</code> 时应包含 <code>X-Location: API Endpoint</code> 响应头。</p>
+        <p>访问 <code>/static/test.txt</code> 时应包含 <code>X-Location: Static Files</code> 响应头（且没有 gzip 压缩）。</p>
+    </div>
+</body>
+</html>
